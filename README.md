@@ -1,0 +1,37 @@
+# AI Poker
+
+Private Texas Hold'em practice table built for solo GTO-style training.
+
+Live: https://private-holdem-gto-20260713-soccz.ether9073.chatgpt.site/?key=9963
+
+## What It Does
+
+- 8-seat Texas Hold'em table with one human player and seven AI opponents.
+- Korean UI with table talk, hand logs, loss analysis, replay review, and opponent reports.
+- Twice-daily bankroll grant challenge flow, so losing the bankroll forces a wait.
+- Pro/GTO-style AI pressure using position, hand strength, equity, pot pressure, and exploitable player stats.
+- Server-session ledger hardening with signed ledger tokens and transition checks.
+
+## Run Locally
+
+Open `index.html` directly in a browser, or build the bundled Sites output:
+
+```bash
+npm run build
+```
+
+The generated runtime output lives in `dist/`.
+
+## Verify
+
+```bash
+node --check script.js
+node --check build.mjs
+node --check dist/server/index.js
+node tests/engine.test.js
+npm run build
+```
+
+## Limits
+
+This is a solo AI practice table, not real-money gambling and not a multiplayer poker server. The live version uses app-level access key gating and server-session ledger protection, but a full server-authoritative multiplayer table would be a separate system.
