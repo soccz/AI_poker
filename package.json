@@ -1,8 +1,24 @@
 {
   "name": "private-holdem-gto-practice",
   "version": "1.0.0",
+  "description": "Private solo Texas Hold'em practice table with GTO-style AI opponents.",
   "private": true,
+  "homepage": "https://private-holdem-gto-20260713-soccz.ether9073.chatgpt.site/?key=9963",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/soccz/AI_poker.git"
+  },
+  "keywords": [
+    "poker",
+    "texas-holdem",
+    "gto",
+    "browser-game",
+    "practice"
+  ],
   "scripts": {
-    "build": "node build.mjs"
+    "build": "node build.mjs",
+    "check": "node --check engine.js && node --check script.js && node --check build.mjs",
+    "test": "node tests/engine.test.js",
+    "verify": "npm run check && npm test && npm run build && node --check dist/server/index.js"
   }
 }
