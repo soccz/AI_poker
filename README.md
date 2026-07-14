@@ -6,6 +6,10 @@ Live: https://private-holdem-gto-20260713-soccz.ether9073.chatgpt.site/?key=9963
 
 Project page: https://soccz.github.io/projects/ai-poker/
 
+## Screenshot
+
+![AI Poker table screenshot](assets/ai-poker-table.png)
+
 ## What It Does
 
 - 8-seat Texas Hold'em table with one human player and seven AI opponents.
